@@ -8,7 +8,7 @@ version = "0.1.1"
 description = "Give an agent an email address - send, and actually receive. Two transports, no domain required, and rails so it cannot become a spam cannon."
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "Apache-2.0" }
+license = { text = "LicenseRef-MITNC-1.0" }
 # Zero dependencies on purpose: smtplib, imaplib and email are in the standard
 # library, and a mail package that drags in a stack is not adoptable in a minute.
 dependencies = []
